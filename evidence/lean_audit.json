@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "wave2_light_count": 8,
+  "p04_bridge_count": 6,
+  "total_audited_count": 14,
+  "wave2_light_axioms": {
+    "OptoFormalWave2.pediatric_irradiance_amplification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave2.pediatric_14p5_vs_17p0_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave2.whole_box_thermal_safety_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave2.whole_box_photochemical_safety_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave2.scan_stall_hazard_amplification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave2.pennesTempRise_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave2.pennesTempRise_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OptoFormalWave2.pennesTempRise_bounded_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "p04_bridge_axioms": {
+    "Projects.P04.bridge_p04_static_candidate_matches_wave2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Projects.P04.bridge_p04_whole_box_safety_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Projects.P04.bridge_p04_pediatric_hazard_amplification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Projects.P04.bridge_p04_scan_stall_candidate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Projects.P04.bridge_p04_dyn_conjugacy_matches_wave2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Projects.P04.bridge_p04_trajectory_in_dyn_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "static_wrapper": {
+    "certificate_sha256": "23398ecf6814cf4898204d06d0130955b0b1b82fc053a9a5e874788cd301e3a4",
+    "wrapper_sha256": "a6cc1c94dc641d4f937131cd16751f421d8f66931e9889811ee87d8e6f438697",
+    "deterministic_transform_verified": true
+  },
+  "dyn_wrapper": {
+    "certificate_sha256": "266e14861f090e0b47aa604832cd60093050418e3f7f2e80f30eaf12053ec3a4",
+    "wrapper_sha256": "3e77622657a60a6f38808b6312773d040cec29378ff8802244f00be5b3e1f607",
+    "deterministic_transform_verified": true
+  }
+}

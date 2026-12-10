@@ -1,0 +1,18 @@
+import OptoFormalWave2.LightSafety
+import Projects.P04
+
+#print axioms OptoFormalWave2.pediatric_irradiance_amplification
+#print axioms OptoFormalWave2.pediatric_14p5_vs_17p0_witness
+#print axioms OptoFormalWave2.whole_box_thermal_safety_iff
+#print axioms OptoFormalWave2.whole_box_photochemical_safety_iff
+#print axioms OptoFormalWave2.scan_stall_hazard_amplification
+#print axioms OptoFormalWave2.pennesTempRise_hasDerivAt
+#print axioms OptoFormalWave2.pennesTempRise_unique
+#print axioms OptoFormalWave2.pennesTempRise_bounded_mono
+
+#print axioms Projects.P04.bridge_p04_static_candidate_matches_wave2
+#print axioms Projects.P04.bridge_p04_whole_box_safety_iff
+#print axioms Projects.P04.bridge_p04_pediatric_hazard_amplification
+#print axioms Projects.P04.bridge_p04_scan_stall_candidate
+#print axioms Projects.P04.bridge_p04_dyn_conjugacy_matches_wave2
+#print axioms Projects.P04.bridge_p04_trajectory_in_dyn_domain

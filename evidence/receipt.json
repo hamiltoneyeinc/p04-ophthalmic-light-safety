@@ -1,0 +1,215 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check_id": "frozen_analytical_ok",
+      "limit": true,
+      "metric": "frozen_analytical_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "jax_pediatric_amp_ok",
+      "limit": true,
+      "metric": "jax_pediatric_amp_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "jax_snell_refraction_focus_ok",
+      "limit": true,
+      "metric": "jax_snell_refraction_focus_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "box_4d_adversarial_ok",
+      "limit": true,
+      "metric": "box_4d_adversarial_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "pennes_rk4_err_ok",
+      "limit": true,
+      "metric": "pennes_rk4_err_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "pennes_rk4_order_ok",
+      "limit": true,
+      "metric": "pennes_rk4_order_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "pennes_scipy_ok",
+      "limit": true,
+      "metric": "pennes_scipy_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "bioheat_2d_monotone_ok",
+      "limit": true,
+      "metric": "bioheat_2d_monotone_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "bioheat_2d_gci_ok",
+      "limit": true,
+      "metric": "bioheat_2d_gci_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "bioheat_2d_energy_balance_ok",
+      "limit": true,
+      "metric": "bioheat_2d_energy_balance_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "bioheat_2d_spot_scaling_ok",
+      "limit": true,
+      "metric": "bioheat_2d_spot_scaling_ok",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "formalgen_static_accepted",
+      "limit": true,
+      "metric": "accepted",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "formalgen_dyn_accepted",
+      "limit": true,
+      "metric": "accepted",
+      "passed": true,
+      "value": true
+    },
+    {
+      "check_id": "lean_audit_and_wrappers",
+      "limit": true,
+      "metric": "passed",
+      "passed": true,
+      "value": true
+    }
+  ],
+  "command": [
+    "verify_p04.sh"
+  ],
+  "inputs": {
+    "expected.json": "f3baeeafca5bd93bade434c302c15b90cd3c981ed3b123767914aee4126a9313",
+    "formalgen_p04.py": "f5f351627264caf6ce55c5ed4aadfedeefa034e60b589f85ca7481f68a46881a"
+  },
+  "kind": "full_replay",
+  "metrics": {
+    "bio_T_1000_mK": "129.72",
+    "bio_T_100_mK": "19.01",
+    "bio_T_250_mK": "45.64",
+    "bio_T_25_mK": "4.29",
+    "bio_asym_ratio": "0.9922",
+    "bio_energy_imb": "1.09e-13",
+    "bio_eqH_1000_K": "0.413",
+    "bio_eqH_100_K": "0.605",
+    "bio_eqH_250_K": "0.581",
+    "bio_eqH_25_K": "0.546",
+    "bio_eqH_dev_pct": "6.0",
+    "bio_eqH_irrad_span": "10",
+    "bio_eqH_mean_K": "0.581",
+    "bio_f1_mK": "19.007",
+    "bio_f2_mK": "19.157",
+    "bio_f3_mK": "19.658",
+    "bio_fext_mK": "18.943",
+    "bio_gci_fine_pct": "0.422",
+    "bio_gci_mid_pct": "1.398",
+    "bio_p_obs": "1.738",
+    "bio_perf_1000_delta_pct": "0.144",
+    "bio_perf_sink_pct": "0.33",
+    "bio_ratio_1000_25": "30.25",
+    "bio_ratio_250_25": "10.64",
+    "bio_rlrl_adult_K": "1.450",
+    "bio_rlrl_ped_K": "1.693",
+    "bio_rlrl_ped_ratio": "1.1678",
+    "box_Hph_corner": "58.136",
+    "box_Hph_gap_pct": "31.8",
+    "box_Hph_halton": "39.636",
+    "box_Hth_corner": "14.713",
+    "box_Hth_gap_pct": "26.6",
+    "box_Hth_halton": "10.805",
+    "box_halton_n": "50,000",
+    "box_lbfgs_n": "32",
+    "box_max_excess": "0.00e+00",
+    "bridge_p04_theorems": "6",
+    "fg_dyn_axioms_audited": "93",
+    "fg_dyn_sha_short": "266e14861f09",
+    "fg_dyn_theorems": "48",
+    "fg_static_axioms_audited": "56",
+    "fg_static_sha_short": "23398ecf6814",
+    "fg_static_theorems": "30",
+    "jax_chief_amp": "1.374554",
+    "jax_chief_rel_err": "0.00e+00",
+    "jax_core_irrad_amp": "1.3991",
+    "jax_finite_rms_amp": "1.2601",
+    "jax_finite_softening_pct": "8.32",
+    "jax_n_rays": "38,809",
+    "jax_snell_focus_comp_adult": "66520",
+    "jax_snell_focus_comp_ped": "48393",
+    "ode_rk4_1600_err": "9.40e-12",
+    "ode_rk4_400_err": "2.45e-09",
+    "ode_rk4_max_all_err": "2.45e-09",
+    "ode_rk4_ratio": "16.09",
+    "ode_scipy_err": "1.46e-12",
+    "ped_amp_exact": "1.3746",
+    "ped_amp_pct": "37.5",
+    "ped_th_amp_exact": "1.1724",
+    "ped_th_amp_pct": "17.2",
+    "project": "P04",
+    "rlrl_0p2_5_adult_Hth": "0.13",
+    "rlrl_0p2_5_ped_Hth": "0.16",
+    "rlrl_0p6_1p5_adult_Hth": "1.33",
+    "rlrl_0p6_1p5_ped_Hth": "1.56",
+    "rlrl_0p6_5_adult_E": "8988",
+    "rlrl_0p6_5_adult_Hth": "0.40",
+    "rlrl_0p6_5_ped_E": "12354",
+    "rlrl_0p6_5_ped_Hth": "0.47",
+    "rlrl_1p2_1p5_adult_Hth": "2.67",
+    "rlrl_1p2_1p5_ped_Hth": "3.13",
+    "rlrl_1p2_5_adult_Hth": "0.80",
+    "rlrl_1p2_5_ped_Hth": "0.94",
+    "rlrl_Kth_ref": "15.0",
+    "rlrl_Q_ref_J_cm2": "1000",
+    "stall_100_ph": "4444.4",
+    "stall_100_th": "66.67",
+    "stall_20_ph": "177.8",
+    "stall_20_th": "13.33",
+    "stall_50_ph": "1111.1",
+    "stall_50_th": "33.33",
+    "total_custom_theorems": "14",
+    "vendor_commit_short": "84c9d2a5",
+    "wave2_light_theorems": "8"
+  },
+  "outputs": {
+    "fig1_p04_box_and_rlrl.png": "ae055e794999c1a7ed86f8af719198c6e489f13aaed5b07fa86c2e7af222fb03",
+    "fig2_p04_2d_bioheat_gci.png": "8b31462e1d1eea08f2260283af0529544fd3308675de10a51ce1443df9963f52",
+    "formalgen_dyn_cert": "266e14861f090e0b47aa604832cd60093050418e3f7f2e80f30eaf12053ec3a4",
+    "formalgen_static_cert": "23398ecf6814cf4898204d06d0130955b0b1b82fc053a9a5e874788cd301e3a4",
+    "lean_audit.json": "286da98b3e0524fcd2dab53ac00fcfcca4ecb1845f7411faa3ac5ee6b79649bb",
+    "paper.pdf": "3a68d58eff6b3b24a10d87b37a9342b4e9fc08f035294107b00cf4b82c942ce9",
+    "results.json": "e985a30d6f43cc5813e9b3ca955cf381f67194e731b04693961f6cb629f2be18",
+    "sandbox_raw.json": "1c2c9cda7aaf1a04dc7c439b5ed2373bb2a7a879e72ccc1291ba251953687663"
+  },
+  "project": "P04",
+  "receipt_sha256": "a35e1a64575201347c322f7cff89aaba0746a09a33f0b9bc8c0724c96306eb1c",
+  "run_id": "p04_full_verify",
+  "schema": "optoformal.receipt.v1",
+  "vendor": {
+    "vendor_clean": true,
+    "vendor_commit": "84c9d2a565a9c4be022d13d3ca33522b044030e4"
+  }
+}

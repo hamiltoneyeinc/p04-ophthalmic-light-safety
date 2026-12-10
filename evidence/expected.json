@@ -1,0 +1,29 @@
+{
+  "schema": "optoformal.expected.v1",
+  "project": "P04",
+  "tolerances": {
+    "frozen_analytical_abs_err_max": 1e-12,
+    "jax_pediatric_amp_rel_err_max": 0.005,
+    "box_4d_adversarial_excess_max": 1e-12,
+    "pennes_rk4_max_err_K_max": 1e-8,
+    "pennes_rk4_order_ratio_min": 12.0,
+    "pennes_rk4_order_ratio_max": 20.0,
+    "pennes_scipy_err_K_max": 1e-9,
+    "bioheat_2d_gci_fine_rel_max": 0.01,
+    "bioheat_2d_energy_balance_rel_max": 1e-9,
+    "bioheat_2d_spot_scaling_ratio_min": 3.0
+  },
+  "frozen_parameters": {
+    "f_pediatric_m": 0.0145,
+    "f_adult_m": 0.0170,
+    "pediatric_amp_exact": 1.3745541022592152,
+    "alpha_min_rad": 0.0015,
+    "alpha_max_rad": 0.100,
+    "rlrl_duration_s": 180.0,
+    "rlrl_wavelength_nm": 650.0,
+    "k_tissue_W_mK": 0.60,
+    "perfusion_W_m3K": 40000.0,
+    "rpe_thickness_m": 10e-6,
+    "rpe_absorption_frac": 0.50
+  }
+}

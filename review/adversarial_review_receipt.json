@@ -1,0 +1,45 @@
+{
+  "project": "P04",
+  "reviewer_family": "OpenAI Codex (blind read-only codex-audit.sh --effort high, CODEX_NO_CONTEXT=1)",
+  "review_date": "2026-12-09",
+  "initial_verdict": "BLOCKED",
+  "verdict": "APPROVED",
+  "blocking_issues_found": 5,
+  "blocking_issues_closed_red_to_green": [
+    {
+      "id": "B1",
+      "witness_class": "W1",
+      "closure": "Added gated on-axis 50 um collimated Snell focusing compression check (>1000x vs unrefracted baseline; fails immediately if Snell refraction is disabled), labeled nodal chief-ray ratio explicitly as geometric regression check, computed central-core bin irradiance ratio, and removed unsupported conservative core-irradiance claim."
+    },
+    {
+      "id": "B2",
+      "witness_class": "W1",
+      "closure": "Replaced uniform RPE source with exact cell-integrated Beer-Lambert exponential absorption (mu_rpe = -ln(1 - 0.50) / 10 um) inside the 10 um RPE layer; replayed unchanged tolerances (fine GCI = 0.422%, energy balance <= 1e-13) and regenerated all figures and PDF."
+    },
+    {
+      "id": "B3",
+      "witness_class": "W3",
+      "closure": "Derived the 10x irradiance span (25 to 250 um at fixed Phi/d), mean, and max percent deviation dynamically from raw sweep for both Figure 2B legend and Typst manuscript via results.json; regenerated Figure 2, PDF, and receipt."
+    },
+    {
+      "id": "B4",
+      "witness_class": "W1",
+      "closure": "Applied frozen 1e-8 K ceiling across all reported RK4 runs (N = 400, 800, 1600) while preserving exact twofold refinement and unchanged error and order tolerances."
+    },
+    {
+      "id": "B5",
+      "witness_class": "W2",
+      "closure": "Reframed scan-stall ratios strictly as conditional 2D circular-footprint subtense comparisons at fixed power/duration, removed generic device/FOV labels, and added explicit 1D linear-sweep dwell contrast (33.3x vs 1111.1x) noting real devices require measured scan dwell and footprint."
+    }
+  ],
+  "advisories_addressed": [
+    "A1: Widened 4D box adversarial search to alpha in [1.5, 100] mrad matching SPEC.md and described it as two 4D box projections matching Lean's separate t and w_t coordinates.",
+    "A2: Attributed large-spot (1000 um) steady-state saturation accurately to finite-domain axial conduction to isothermal boundaries, reporting exact perfusion sink fraction and 1000 um no-perfusion sensitivity.",
+    "A3: Added strict finiteness and strict positivity validation guards to demo/rlrl_safety_demo.py."
+  ],
+  "post_fix_replay": {
+    "command": "<workspace>/workspace/projects/p04/verify_p04.sh",
+    "exit_code": 0,
+    "receipt_sha256": "a35e1a64575201347c322f7cff89aaba0746a09a33f0b9bc8c0724c96306eb1c"
+  }
+}
