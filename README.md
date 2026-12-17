@@ -6,7 +6,7 @@
 
 [Paper (PDF)](paper/paper.pdf) · [Typst source](paper/paper.typ) · [Figure script](paper/make_figures.py) · [Results](evidence/results.json) · [Expected gates](evidence/expected.json) · [Historical receipt](evidence/receipt.json) · [Lean audit](evidence/lean_audit.json) · [Demo](demo/rlrl_safety_demo.py) · [Lean proofs](lean/) · [License](LICENSE)
 
-- **Preprint PDF (9 pages, v1.1.0):** [`paper/paper.pdf`](paper/paper.pdf) (SHA-256 `8f6e4cca652a78732cda1a9c6ab53ebf599912f63100a0746498d542c26edd2e`)
+- **Preprint PDF (9 pages, v1.1.0):** [`paper/paper.pdf`](paper/paper.pdf) (SHA-256 `a257d37be82ec3bfc7663b4dfce28e62d8fedfcaeb702f633189df3dd856e334`)
 - **Zenodo DOI (`v1.1.0`):** [`10.5281/zenodo.25332265`](https://doi.org/10.5281/zenodo.25332265) (evergreen concept DOI: [`10.5281/zenodo.25052800`](https://doi.org/10.5281/zenodo.25052800); historical `v1.0.0`: [`10.5281/zenodo.25052801`](https://doi.org/10.5281/zenodo.25052801))
 
 ## Abstract
@@ -43,6 +43,15 @@ python3 demo/rlrl_safety_demo.py
 ```
 
 *(Note on `demo/rlrl_safety_demo.py`: the demo evaluates BOTH illustrative ceilings `H_th` and `H_ph` together and returns `whole_box_safe_under_param_limits = false` whenever either ratio exceeds `1`, e.g., even with `--alpha-lo 5` where `H_th = 0.469` and `H_ph = 2.224`. Its combined Boolean therefore answers a different question from the 650 nm thermal-only Table 2 in the paper, where `H_ph` is assigned to short-wavelength sources.)*
+
+External-environment proof & full study replay commands (not self-contained in this public archive; require the unbundled inputs listed below):
+
+```bash
+# Inside an external Lean 4.12.0 + Mathlib + FormalGen (Static, Dyn) project:
+lake build OptoFormalWave2.LightSafety Projects.P04 Projects.P04Audit
+# Inside the external JAX + SciPy + bwrap sandbox environment with verify_p04.sh & formalgen_p04.py:
+python3 sim/run_p04_study.py
+```
 
 *(Note on byte-for-byte regeneration and full proof/simulation replay: Using a different `matplotlib` version updates the PDF producer metadata inside `paper/figures/*.pdf` and changes the SHA-256 digests of regenerated PDFs relative to `SHA256SUMS`, even when plotted geometry matches. Rebuilding the Lean 4.12.0 proofs requires an external Lean project bundling Mathlib and FormalGen's `Static` and `Dyn` modules; re-running `sim/run_p04_study.py` requires JAX, SciPy, the unbundled replay script `verify_p04.sh`, `formalgen_p04.py` and its two driver summaries, and the `bwrap` sandbox runner. The preserved historical `evidence/receipt.json` records digests from an earlier build — PDF `3a68d58e...`, `results.json` `e985a30d...`, and figure 2 `8b31462e...` — distinct from the locked v1.0.0 files `6a2c0611...`, `53e5f7a9...`, and `ba4050a2...`, and the v1.1.0 PDF above; the preserved historical `review/adversarial_review_receipt.json` summarizes the energy residual as `<= 1e-13`, whereas `evidence/receipt.json` and `evidence/results.json` record `1.09e-13`, passing the `1e-9` gate.)*
 
