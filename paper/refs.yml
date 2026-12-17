@@ -1,0 +1,171 @@
+jiang2022:
+  type: article
+  author:
+    - "Jiang, Yu"
+    - "Zhu, Zhuoting"
+    - "Tan, Xingping"
+    - "Kong, Xiangbin"
+    - "Zhong, Hui"
+    - "Zhang, Jian"
+    - "Xiong, Ruilin"
+    - "Yuan, Yixiong"
+    - "Zeng, Junwen"
+    - "Morgan, Ian G."
+    - "He, Mingguang"
+  title: "Effect of repeated low-level red-light therapy for myopia control in children: a multicenter randomized controlled trial"
+  parent:
+    type: periodical
+    title: "Ophthalmology"
+    volume: 129
+    issue: 5
+  date: 2022
+  page-range: 509-519
+  serial-number:
+    doi: "10.1016/j.ophtha.2021.11.023"
+    pmid: "34863776"
+
+liu2023:
+  type: article
+  author:
+    - "Liu, Huanyu"
+    - "Yang, Yuan"
+    - "Guo, Jingli"
+    - "Peng, Jie"
+    - "Zhao, Peiquan"
+  title: "Retinal damage after repeated low-level red-light laser exposure"
+  parent:
+    type: periodical
+    title: "JAMA Ophthalmology"
+    volume: 141
+    issue: 7
+  date: 2023
+  page-range: 693-695
+  serial-number:
+    doi: "10.1001/jamaophthalmol.2023.1548"
+    pmid: "37227712"
+
+ostrin2024:
+  type: article
+  author:
+    - "Ostrin, Lisa A."
+    - "Schill, Alexander W."
+  title: "Red light instruments for myopia exceed safety limits"
+  parent:
+    type: periodical
+    title: "Ophthalmic and Physiological Optics"
+    volume: 44
+    issue: 2
+  date: 2024
+  page-range: 241-248
+  serial-number:
+    doi: "10.1111/opo.13272"
+    pmid: "38180093"
+    pmcid: "PMC10922340"
+
+iso15004:
+  type: misc
+  author:
+    - name: "International Organization for Standardization"
+  title: "ISO 15004-2:2024. Ophthalmic instruments: Fundamental requirements and test methods. Part 2: Light hazard protection"
+  publisher: "International Organization for Standardization"
+  date: 2024
+
+ansiz8036:
+  type: misc
+  author:
+    - name: "American National Standards Institute"
+  title: "ANSI Z80.36:2021. Light Hazard Protection for Ophthalmic Instruments"
+  publisher: "American National Standards Institute"
+  date: 2021
+
+icnirp2013:
+  type: article
+  author:
+    - name: "International Commission on Non-Ionizing Radiation Protection"
+  title: "ICNIRP guidelines on limits of exposure to laser radiation of wavelengths between 180 nm and 1,000 µm"
+  parent:
+    type: periodical
+    title: "Health Physics"
+    volume: 105
+    issue: 3
+  date: 2013
+  page-range: 271-295
+  serial-number:
+    doi: "10.1097/HP.0b013e3182983fd4"
+    pmid: "30522251"
+
+delori2007:
+  type: article
+  author:
+    - "Delori, François C."
+    - "Webb, Robert H."
+    - "Sliney, David H."
+  title: "Maximum permissible exposures for ocular safety (ANSI 2000), with emphasis on ophthalmic devices"
+  parent:
+    type: periodical
+    title: "Journal of the Optical Society of America A"
+    volume: 24
+    issue: 5
+  date: 2007
+  page-range: 1250-1265
+  serial-number:
+    doi: "10.1364/josaa.24.001250"
+    pmid: "17429471"
+
+marom2026:
+  type: misc
+  author:
+    - "Marom, Lee"
+    - "Buehler, Markus J."
+  title: "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design"
+  publisher: "arXiv:2611.41809, posted November 30, 2026"
+  date: 2026
+  url: "https://arxiv.org/abs/2611.41809"
+  note: "Code: https://github.com/lamm-mit/FormalGen (Apache-2.0)"
+
+pennes1948:
+  type: article
+  author:
+    - "Pennes, Harry H."
+  title: "Analysis of tissue and arterial blood temperatures in the resting human forearm"
+  parent:
+    type: periodical
+    title: "Journal of Applied Physiology"
+    volume: 1
+    issue: 2
+  date: 1948
+  page-range: 93-122
+  serial-number:
+    doi: "10.1152/jappl.1948.1.2.93"
+  note: "1998 reprint PMID: 9714612"
+
+celik2008:
+  type: article
+  author:
+    - "Celik, Ismail B."
+    - "Ghia, Urmila"
+    - "Roache, Patrick J."
+    - "Freitas, Christopher J."
+    - "Coleman, Hugh W."
+    - "Raad, Peter E."
+  title: "Procedure for estimation and reporting of uncertainty due to discretization in CFD applications"
+  parent:
+    type: periodical
+    title: "Journal of Fluids Engineering"
+    volume: 130
+    issue: 7
+  date: 2008
+  page-range: "078001"
+  serial-number:
+    doi: "10.1115/1.2960953"
+
+carslaw1959:
+  type: book
+  author:
+    - "Carslaw, H. S."
+    - "Jaeger, J. C."
+  title: "Conduction of Heat in Solids"
+  edition: 2
+  publisher: "Clarendon Press"
+  location: "Oxford"
+  date: 1959
